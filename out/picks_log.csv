@@ -12,4 +12,4 @@ game_id,espn,season,week,gameday,gametime,away,home,pick,win_prob,margin,home_wi
 2026_13_BUF_NE,401873105,2026,13,2026-12-06,16:25,BUF,NE,BUF,0.77,9.5,0.23,-9.5,-8.5,False,True,False,,,Josh Allen,Tommy DeVito,nflverse,2026-12-06 13:20 UTC
 2026_13_CAR_MIN,401873106,2026,13,2026-12-06,16:25,CAR,MIN,MIN,0.608,3.5,0.608,3.5,7.0,False,False,False,,,Bryce Young,Kirk Cousins,nflverse,2026-12-06 13:20 UTC
 2026_13_HOU_PIT,401873107,2026,13,2026-12-06,20:20,HOU,PIT,PIT,0.536,1.2,0.536,1.2,-2.5,True,False,True,,,C.J. Stroud,Mason Rudolph,nflverse,2026-12-06 13:20 UTC
-2026_13_DAL_SEA,401873108,2026,13,2026-12-07,20:15,DAL,SEA,SEA,0.544,1.4,0.544,1.4,6.5,False,False,False,22.0,Slight Chance Light Rain,Dak Prescott,Sam Darnold,nflverse,2026-12-07 18:56 UTC
+2026_13_DAL_SEA,401873108,2026,13,2026-12-07,20:15,DAL,SEA,SEA,0.526,0.8,0.526,0.8,6.0,False,False,False,35.0,Chance Light Rain,Dak Prescott,Sam Darnold,nflverse,2026-12-07 22:54 UTC
