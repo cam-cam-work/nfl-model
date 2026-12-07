@@ -1,0 +1,30 @@
+name: Daily betting lines snapshot
+on:
+  schedule:
+    - cron: "0 16 * * *"    # 11:00 AM ET every day: builds a history of how each line moves
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: picks
+  cancel-in-progress: false
+jobs:
+  lines:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas requests
+      - env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: mkdir -p /tmp/o && python scripts/odds_api.py /tmp/o odds/lines_log.csv
+      - name: Save results
+        run: |
+          git config user.name "nfl-model bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add odds
+          git diff --cached --quiet || git commit -m "Log betting lines"
+          git pull --rebase -q && git push -q

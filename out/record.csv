@@ -1,0 +1,14 @@
+season,week,gameday,away,home,pick,win_prob,winner,model_hit,line_pick,line_hit,pred_margin_home,margin_home,miss_pts,flag_vs_line,flag_new_qb,flag_wet,espn
+2026,13,2026-12-03,KC,LA,LA,0.652,KC,False,KC,1.0,5.0,-7.0,12.0,True,False,False,401873096
+2026,13,2026-12-06,CIN,CLE,CIN,0.774,CLE,False,CIN,0.0,-9.7,17.0,26.7,False,True,True,401873097
+2026,13,2026-12-06,DET,ATL,DET,0.722,DET,True,DET,1.0,-7.6,-8.0,0.4,False,False,False,401873098
+2026,13,2026-12-06,GB,NO,GB,0.68,GB,True,GB,1.0,-6.0,-13.0,7.0,False,True,False,401873099
+2026,13,2026-12-06,JAX,CHI,CHI,0.557,CHI,True,CHI,1.0,1.8,18.0,16.2,False,False,True,401873100
+2026,13,2026-12-06,LAC,TB,TB,0.706,TB,True,TB,1.0,7.0,8.0,1.0,False,True,False,401873101
+2026,13,2026-12-06,SF,NYG,SF,0.682,SF,True,SF,1.0,-6.1,-10.0,3.9,False,True,False,401873095
+2026,13,2026-12-06,WAS,TEN,WAS,0.649,TEN,False,WAS,0.0,-4.9,7.0,11.9,False,False,True,401873102
+2026,13,2026-12-06,MIA,DEN,DEN,0.857,DEN,True,DEN,1.0,13.7,31.0,17.3,False,False,True,401873103
+2026,13,2026-12-06,PHI,ARI,PHI,0.646,ARI,False,PHI,0.0,-4.8,1.0,5.8,False,True,False,401873104
+2026,13,2026-12-06,BUF,NE,BUF,0.77,NE,False,BUF,0.0,-9.5,2.0,11.5,False,True,False,401873105
+2026,13,2026-12-06,CAR,MIN,MIN,0.608,MIN,True,MIN,1.0,3.5,13.0,9.5,False,False,False,401873106
+2026,13,2026-12-06,HOU,PIT,PIT,0.536,PIT,True,HOU,0.0,1.2,3.0,1.8,True,False,True,401873107

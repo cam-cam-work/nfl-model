@@ -3,7 +3,7 @@ Usage: python scripts/make_picks.py <out_dir>
 Flags:  vs_line = model picks a different winner than the betting line (the only flag with a proven record: ~48% right)
         new_qb  = either team's starter differs from its last game      (note only: picks were as reliable as usual)
         wet     = 50%+ chance of rain or snow at kickoff, outdoors      (note only)"""
-import sys, datetime, requests, numpy as np, pandas as pd
+import sys, os, datetime, requests, numpy as np, pandas as pd
 OUT = sys.argv[1]
 STADIUM = {"ARI": (33.5276, -112.2626), "ATL": (33.7554, -84.4008), "BAL": (39.2780, -76.6227), "BUF": (42.7738, -78.7870), "CAR": (35.2258, -80.8528),
            "CHI": (41.8623, -87.6167), "CIN": (39.0955, -84.5161), "CLE": (41.5061, -81.6995), "DAL": (32.7473, -97.0945), "DEN": (39.7439, -105.0201),
@@ -26,6 +26,13 @@ def forecast(team, kickoff_utc):
         print("forecast skipped for", team, repr(x))
     return None, None
 p = pd.read_csv(f"{OUT}/predictions_next_week.csv")
+p["line_source"] = "nflverse"
+if os.path.exists(f"{OUT}/lines_now.csv"):                       # fresher multi-book consensus, when the odds step ran
+    ln = pd.read_csv(f"{OUT}/lines_now.csv").sort_values("commence").drop_duplicates(["away", "home"])
+    p = p.merge(ln[["away", "home", "spread_home", "books"]], left_on=["away_team", "home_team"], right_on=["away", "home"], how="left")
+    use = p.spread_home.notna()
+    p.loc[use, "spread_line"] = p.loc[use, "spread_home"]; p.loc[use, "line_source"] = "odds-api"
+    print("lines from The Odds API for", int(use.sum()), "of", len(p), "games")
 rows = []
 for r in p.itertuples():
     home_pick = r.home_win_prob >= 0.5
@@ -40,7 +47,7 @@ for r in p.itertuples():
                      home_win_prob=round(r.home_win_prob, 3), pred_margin_home=round(r.pred_margin, 1), spread_home=r.spread_line,
                      flag_vs_line=bool(has_line and np.sign(r.pred_margin) != np.sign(r.spread_line)),
                      flag_new_qb=bool(r.any_qb_change > 0), flag_wet=wet, precip_chance=pop, forecast=txt,
-                     away_qb=r.away_qb_name, home_qb=r.home_qb_name))
+                     away_qb=r.away_qb_name, home_qb=r.home_qb_name, line_source=r.line_source))
 d = pd.DataFrame(rows); d.to_csv(f"{OUT}/picks.csv", index=False)
 stamp = datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
 L = [f"# Week {int(d.week.iloc[0])} picks", "", f"Updated {stamp}. Model version 5 (12 inputs). Not betting advice.", "",
@@ -49,4 +56,10 @@ for r in d.itertuples():
     line = "n/a" if pd.isna(r.spread_home) else ("pick'em" if r.spread_home == 0 else f"{r.home if r.spread_home > 0 else r.away} by {abs(r.spread_home):g}")
     f = (["CAUTION: disagrees with line"] if r.flag_vs_line else []) + (["new QB"] if r.flag_new_qb else []) + (["wet weather"] if r.flag_wet else [])
     L.append(f"| {r.away} at {r.home} | {r.pick} {r.win_prob:.0%} | {r.margin} | {line} | {', '.join(f) or '-'} |")
+# running log: the latest pick made before each game kicked off (only unplayed games are ever in `d`)
+d2 = d.assign(logged=stamp)
+if os.path.exists(f"{OUT}/picks_log.csv"):
+    old = pd.read_csv(f"{OUT}/picks_log.csv", dtype={"espn": str})
+    d2 = pd.concat([old[~old.game_id.isin(d2.game_id)], d2.astype({"espn": str})], ignore_index=True)
+d2.sort_values(["season", "week", "gameday", "gametime"]).to_csv(f"{OUT}/picks_log.csv", index=False)
 open(f"{OUT}/picks.md", "w").write("\n".join(L) + "\n"); print("\n".join(L))
