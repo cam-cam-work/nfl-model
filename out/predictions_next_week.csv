@@ -1,2 +1,2 @@
 game_id,espn,season,week,gameday,gametime,location,away_team,home_team,pred_margin,home_win_prob,spread_line,market_home_prob,any_qb_change,elo_h,elo_a,roof,away_qb_name,home_qb_name,d_qb_val,d_inj_out,rest_diff,d_f_pt_margin,wx_known
-2026_13_DAL_SEA,401873108,2026,13,2026-12-07,20:15,Home,DAL,SEA,1.4170899459100637,0.5439517346765365,6.5,0.6849128309162449,0,1636.9051527698168,1458.9184636349705,outdoors,Dak Prescott,Sam Darnold,-3.9199998378443004,0.0,-3,4.935069883155327,0
+2026_13_DAL_SEA,401873108,2026,13,2026-12-07,20:15,Home,DAL,SEA,1.4136594168638645,0.5438457651122124,6.5,0.6849128309162449,0,1636.9051527698168,1458.9184636349705,outdoors,Dak Prescott,Sam Darnold,-3.9199998378443004,-1.0,-3,4.935069883155327,0

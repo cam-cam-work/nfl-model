@@ -1,6 +1,6 @@
 # Week 13 picks
 
-Updated 2026-12-07 18:21 UTC. Model version 5 (12 inputs). Not betting advice.
+Updated 2026-12-07 18:43 UTC. Model version 5 (12 inputs). Not betting advice.
 
 | Game | Pick | Margin | Line | Flags |
 |---|---|---|---|---|
