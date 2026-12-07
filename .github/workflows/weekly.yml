@@ -1,0 +1,44 @@
+name: Weekly picks
+on:
+  schedule:
+    - cron: "30 10 * * 2"   # Tuesday 5:30 AM ET: scores and stats from the week just played
+    - cron: "30 0 * * 6"    # Friday 7:30 PM ET: after final injury reports
+    - cron: "0 14 * * 0"    # Sunday 9:00 AM ET: game-day injuries, starters and forecasts
+    - cron: "0 22 * * 1"    # Monday 5:00 PM ET: before Monday night
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/weekly.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: picks
+  cancel-in-progress: false
+jobs:
+  picks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas numpy scipy scikit-learn requests
+      - uses: actions/cache@v4
+        with:
+          path: data
+          key: nflverse-${{ github.run_id }}
+          restore-keys: nflverse-
+      - run: python scripts/fetch.py data
+      - run: python scripts/espn_injuries.py data
+      - run: python scripts/quarters.py data
+      - run: python scripts/players.py data
+      - run: python scripts/model.py data out | tee out/run.log
+      - run: python scripts/make_picks.py out
+      - name: Save results
+        run: |
+          git config user.name "nfl-model bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add out
+          git diff --cached --quiet || git commit -m "Update picks"
+          git pull --rebase -q && git push -q
