@@ -12,3 +12,4 @@ season,week,gameday,away,home,pick,win_prob,winner,model_hit,line_pick,line_hit,
 2026,13,2026-12-06,BUF,NE,BUF,0.77,NE,False,BUF,0.0,-9.5,2.0,11.5,False,True,False,401873105
 2026,13,2026-12-06,CAR,MIN,MIN,0.608,MIN,True,MIN,1.0,3.5,13.0,9.5,False,False,False,401873106
 2026,13,2026-12-06,HOU,PIT,PIT,0.536,PIT,True,HOU,0.0,1.2,3.0,1.8,True,False,True,401873107
+2026,13,2026-12-07,DAL,SEA,SEA,0.526,SEA,True,SEA,1.0,0.8,26.0,25.2,False,False,False,401873108

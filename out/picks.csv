@@ -1,2 +1,16 @@
 game_id,espn,season,week,gameday,gametime,away,home,pick,win_prob,margin,home_win_prob,pred_margin_home,spread_home,flag_vs_line,flag_new_qb,flag_wet,precip_chance,forecast,away_qb,home_qb,line_source
-2026_13_DAL_SEA,401873108,2026,13,2026-12-07,20:15,DAL,SEA,SEA,0.526,0.8,0.526,0.8,6.0,False,False,False,35,Chance Light Rain,Dak Prescott,Sam Darnold,nflverse
+2026_14_MIN_NE,401873109,2026,14,2026-12-10,20:15,MIN,NE,MIN,0.543,1.4,0.457,-1.4,-5.5,False,False,False,10.0,Mostly Cloudy,Kirk Cousins,Tommy DeVito,nflverse
+2026_14_ATL_CLE,401873110,2026,14,2026-12-13,13:00,ATL,CLE,CLE,0.589,2.9,0.589,2.9,4.5,False,False,True,62.0,Light Rain Likely,Michael Penix Jr.,Shedeur Sanders,nflverse
+2026_14_CHI_MIA,401873111,2026,14,2026-12-13,13:00,CHI,MIA,CHI,0.863,14.0,0.137,-14.0,-16.5,False,False,False,38.0,Chance Rain Showers,Caleb Williams,Kyle McCord,nflverse
+2026_14_DEN_NYJ,401873112,2026,14,2026-12-13,13:00,DEN,NYJ,DEN,0.632,4.3,0.368,-4.3,-3.0,False,False,False,2.0,Sunny,Bo Nix,Geno Smith,nflverse
+2026_14_HOU_WAS,401873113,2026,14,2026-12-13,13:00,HOU,WAS,HOU,0.517,0.5,0.483,-0.5,-2.5,False,False,False,6.0,Sunny,C.J. Stroud,Jayden Daniels,nflverse
+2026_14_IND_PHI,401873114,2026,14,2026-12-13,13:00,IND,PHI,IND,0.505,0.1,0.495,-0.1,3.0,True,False,False,3.0,Sunny,Anthony Richardson,Joe Milton III,nflverse
+2026_14_KC_CIN,401873119,2026,14,2026-12-13,13:00,KC,CIN,KC,0.52,0.6,0.48,-0.6,-3.0,False,False,True,74.0,Light Rain Likely,Patrick Mahomes,Joe Burrow,nflverse
+2026_14_NO_CAR,401873115,2026,14,2026-12-13,13:00,NO,CAR,CAR,0.701,6.8,0.701,6.8,5.5,False,False,False,23.0,Slight Chance Light Rain,Spencer Rattler,Bryce Young,nflverse
+2026_14_TB_BAL,401873116,2026,14,2026-12-13,13:00,TB,BAL,BAL,0.523,0.8,0.523,0.8,2.5,False,False,False,5.0,Sunny,Baker Mayfield,Jacoby Brissett,nflverse
+2026_14_TEN_DET,401873117,2026,14,2026-12-13,13:00,TEN,DET,DET,0.834,12.5,0.834,12.5,8.5,False,False,False,,,Cam Ward,Jared Goff,nflverse
+2026_14_LAC_LV,401873118,2026,14,2026-12-13,16:05,LAC,LV,LV,0.556,1.8,0.556,1.8,3.5,False,False,False,,,Justin Herbert,Fernando Mendoza,nflverse
+2026_14_LA_SF,401873120,2026,14,2026-12-13,16:25,LA,SF,SF,0.607,3.5,0.607,3.5,5.5,False,False,False,0.0,Sunny,Matthew Stafford,Brock Purdy,nflverse
+2026_14_NYG_SEA,401873121,2026,14,2026-12-13,16:25,NYG,SEA,SEA,0.677,5.9,0.677,5.9,6.5,False,False,True,56.0,Light Rain Likely,J.J. McCarthy,Sam Darnold,nflverse
+2026_14_BUF_GB,401873122,2026,14,2026-12-13,20:20,BUF,GB,BUF,0.619,3.9,0.381,-3.9,-2.5,False,False,False,2.0,Partly Cloudy,Josh Allen,Jordan Love,nflverse
+2026_14_PIT_JAX,401873123,2026,14,2026-12-14,20:15,PIT,JAX,JAX,0.58,2.6,0.58,2.6,6.5,False,False,False,,,Mason Rudolph,Trevor Lawrence,nflverse
