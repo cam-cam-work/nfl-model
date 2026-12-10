@@ -2,6 +2,7 @@ name: Weekly picks
 on:
   schedule:
     - cron: "30 10 * * 2"   # Tuesday 5:30 AM ET: scores and stats from the week just played
+    - cron: "0 21 * * 4"    # Thursday 4:00 PM ET: before Thursday night
     - cron: "30 0 * * 6"    # Friday 7:30 PM ET: after final injury reports
     - cron: "0 14 * * 0"    # Sunday 9:00 AM ET: game-day injuries, starters and forecasts
     - cron: "0 22 * * 1"    # Monday 5:00 PM ET: before Monday night
