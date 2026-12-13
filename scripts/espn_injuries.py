@@ -14,6 +14,8 @@ NAMES = {"Arizona Cardinals": "ARI", "Atlanta Falcons": "ATL", "Baltimore Ravens
 try:
     g = pd.read_csv(f"{D}/games.csv")
     now = datetime.datetime.utcnow(); season = now.year if now.month >= 8 else now.year - 1
+    import os
+    if os.path.exists(f"{D}/espn_status_now.csv"): os.remove(f"{D}/espn_status_now.csv")   # never reuse a stale list
     todo = g[(g.season == season) & g.home_score.isna()]
     if todo.empty: raise SystemExit("no unplayed games")
     week = int(todo.week.min()); wk = todo[todo.week == week]
@@ -35,8 +37,8 @@ try:
     e = pd.DataFrame(rows)
     if len(e) < 40: raise SystemExit(f"ESPN list too short ({len(e)}); leaving injuries unchanged")
     print("ESPN rows:", len(e), "| statuses:", e.status.value_counts().head(6).to_dict(), "| teams seen:", e.team.nunique())
-    e = e[e.status.isin(["Out", "Doubtful"]) & e.team.isin(teams)]
-    n_named = len(e)
+    e = e[e.status.isin(["Out", "Doubtful", "Questionable"]) & e.team.isin(teams)]
+    n_named = int(e.status.isin(["Out", "Doubtful"]).sum())
     pm = pd.read_csv(f"{D}/players_master.csv", usecols=["gsis_id", "espn_id"], dtype=str, low_memory=False)
     pm["espn_id"] = pm.espn_id.str.replace(r"\.0$", "", regex=True)
     e = e.merge(pm.dropna().drop_duplicates("espn_id"), on="espn_id", how="left")
@@ -46,6 +48,8 @@ try:
         e.loc[e.gsis_id.isna(), "gsis_id"] = e.loc[e.gsis_id.isna(), "name"].map(nm)
     except Exception: pass
     e = e.dropna(subset=["gsis_id"])
+    e[["team", "gsis_id", "name", "pos", "status"]].to_csv(f"{D}/espn_status_now.csv", index=False)   # read by key_players.py
+    e = e[e.status.isin(["Out", "Doubtful"])]
     print(f"ruled out on this week's teams: {n_named} named by ESPN, {len(e)} matched to player ids")
     if n_named == 0 or len(e) < 0.6 * n_named:
         raise SystemExit("could not match ESPN's list reliably; leaving injuries unchanged")

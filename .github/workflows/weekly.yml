@@ -2,8 +2,10 @@ name: Weekly picks
 on:
   schedule:
     - cron: "30 10 * * 2"   # Tuesday 5:30 AM ET: scores and stats from the week just played
+    - cron: "0 21 * * 4"    # Thursday 4:00 PM ET: before Thursday night
     - cron: "30 0 * * 6"    # Friday 7:30 PM ET: after final injury reports
     - cron: "0 14 * * 0"    # Sunday 9:00 AM ET: game-day injuries, starters and forecasts
+    - cron: "45 16 * * 0"   # Sunday 11:45 AM ET: after inactive lists for the early games
     - cron: "0 22 * * 1"    # Monday 5:00 PM ET: before Monday night
   workflow_dispatch:
   push:
@@ -38,6 +40,7 @@ jobs:
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python scripts/odds_api.py out odds/lines_log.csv
+      - run: python scripts/key_players.py data out
       - run: python scripts/make_picks.py out
       - run: python scripts/record.py data out
       - name: Save results

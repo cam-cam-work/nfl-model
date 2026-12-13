@@ -2,7 +2,9 @@
 Usage: python scripts/make_picks.py <out_dir>
 Flags:  vs_line = model picks a different winner than the betting line (the only flag with a proven record: ~48% right)
         new_qb  = either team's starter differs from its last game      (note only: picks were as reliable as usual)
-        wet     = 50%+ chance of rain or snow at kickoff, outdoors      (note only)"""
+        wet     = 50%+ chance of rain or snow at kickoff, outdoors      (note only)
+        key_player = a player carrying 20%+ of his team's rushing and receiving yards, or its usual quarterback,
+                     is questionable, doubtful or out                    (note only: 68% right in 327 tested games)"""
 import sys, os, datetime, requests, numpy as np, pandas as pd
 OUT = sys.argv[1]
 STADIUM = {"ARI": (33.5276, -112.2626), "ATL": (33.7554, -84.4008), "BAL": (39.2780, -76.6227), "BUF": (42.7738, -78.7870), "CAR": (35.2258, -80.8528),
@@ -33,6 +35,11 @@ if os.path.exists(f"{OUT}/lines_now.csv"):                       # fresher multi
     use = p.spread_home.notna()
     p.loc[use, "spread_line"] = p.loc[use, "spread_home"]; p.loc[use, "line_source"] = "odds-api"
     print("lines from The Odds API for", int(use.sum()), "of", len(p), "games")
+KEY = {}
+if os.path.exists(f"{OUT}/key_players.csv"):
+    kp = pd.read_csv(f"{OUT}/key_players.csv")
+    for k in kp[kp.status.isin(["Questionable", "Doubtful", "Out"])].itertuples():
+        KEY.setdefault(k.team, []).append(f"{k.name} ({k.pos}, {k.status.lower()})")
 rows = []
 for r in p.itertuples():
     home_pick = r.home_win_prob >= 0.5
@@ -47,6 +54,8 @@ for r in p.itertuples():
                      home_win_prob=round(r.home_win_prob, 3), pred_margin_home=round(r.pred_margin, 1), spread_home=r.spread_line,
                      flag_vs_line=bool(has_line and np.sign(r.pred_margin) != np.sign(r.spread_line)),
                      flag_new_qb=bool(r.any_qb_change > 0), flag_wet=wet, precip_chance=pop, forecast=txt,
+                     flag_key_player=bool(KEY.get(r.away_team) or KEY.get(r.home_team)),
+                     key_player_note="; ".join(KEY.get(r.away_team, []) + KEY.get(r.home_team, [])),
                      away_qb=r.away_qb_name, home_qb=r.home_qb_name, line_source=r.line_source))
 d = pd.DataFrame(rows); d.to_csv(f"{OUT}/picks.csv", index=False)
 stamp = datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
@@ -54,7 +63,7 @@ L = [f"# Week {int(d.week.iloc[0])} picks", "", f"Updated {stamp}. Model version
      "| Game | Pick | Margin | Line | Flags |", "|---|---|---|---|---|"]
 for r in d.itertuples():
     line = "n/a" if pd.isna(r.spread_home) else ("pick'em" if r.spread_home == 0 else f"{r.home if r.spread_home > 0 else r.away} by {abs(r.spread_home):g}")
-    f = (["CAUTION: disagrees with line"] if r.flag_vs_line else []) + (["new QB"] if r.flag_new_qb else []) + (["wet weather"] if r.flag_wet else [])
+    f = (["CAUTION: disagrees with line"] if r.flag_vs_line else []) + (["new QB"] if r.flag_new_qb else []) + (["wet weather"] if r.flag_wet else []) + ([f"key player in doubt: {r.key_player_note}"] if r.flag_key_player else [])
     L.append(f"| {r.away} at {r.home} | {r.pick} {r.win_prob:.0%} | {r.margin} | {line} | {', '.join(f) or '-'} |")
 # running log: the latest pick made before each game kicked off (only unplayed games are ever in `d`)
 d2 = d.assign(logged=stamp)
