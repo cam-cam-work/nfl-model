@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 13:36 UTC",
+ "updated": "2026-12-13 13:52 UTC",
  "tracking_since": "2026 week 13",
  "overall": {
   "games": 15,
@@ -40,6 +40,16 @@
   "line_losses": 3,
   "line_pct": 0.4,
   "avg_miss_pts": 14.8
+ },
+ "key_player_note": {
+  "games": 0,
+  "model_wins": 0,
+  "model_losses": 0,
+  "model_pct": null,
+  "line_wins": 0,
+  "line_losses": 0,
+  "line_pct": null,
+  "avg_miss_pts": null
  },
  "no_flags": {
   "games": 4,

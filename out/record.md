@@ -1,6 +1,6 @@
 # Model record
 
-Updated 2026-12-13 13:36 UTC. Tracking began with 2026 week 13. Picks are the last ones made before kickoff.
+Updated 2026-12-13 13:52 UTC. Tracking began with 2026 week 13. Picks are the last ones made before kickoff.
 
 **Model: 10-5 (67%)** | Betting line: 10-5 (67%)
 
@@ -10,6 +10,7 @@ Updated 2026-12-13 13:36 UTC. Tracking began with 2026 week 13. Picks are the la
 | Caution: disagreed with line | 1-1 |
 | Note: new QB | 3-3 |
 | Note: wet weather | 3-2 |
+| Note: key player in doubt | 0-0 |
 
 | Week | Model | Line |
 |---|---|---|
