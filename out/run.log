@@ -24,7 +24,7 @@ standardized coefficients (points of margin per 1 sd):
    gameday away_team home_team  pred_margin  home_win_prob  spread_line  market_home_prob  d_inj_out  d_qb_val
 2026-12-13       ATL       CLE        3.019          0.593          3.0             0.588       -2.0    -2.680
 2026-12-13       CHI       MIA      -14.035          0.137        -16.5             0.111        2.0    -9.649
-2026-12-13       DEN       NYJ       -4.344          0.368         -3.0             0.412        1.0     1.034
+2026-12-13       DEN       NYJ       -4.051          0.376         -3.0             0.412        0.0     1.034
 2026-12-13       HOU       WAS       -0.198          0.494         -3.0             0.412       -2.0    -1.211
 2026-12-13       IND       PHI       -1.317          0.459          3.0             0.588        2.0    -0.916
 2026-12-13        KC       CIN       -0.225          0.493         -2.5             0.427       -1.0     2.307

@@ -1,12 +1,12 @@
 # Week 14 picks
 
-Updated 2026-12-13 13:52 UTC. Model version 5 (12 inputs). Not betting advice.
+Updated 2026-12-13 14:55 UTC. Model version 5 (12 inputs). Not betting advice.
 
 | Game | Pick | Margin | Line | Flags |
 |---|---|---|---|---|
 | ATL at CLE | CLE 59% | 3.0 | CLE by 3 | new QB, wet weather |
 | CHI at MIA | CHI 86% | 14.0 | CHI by 16.5 | key player in doubt: Ollie Gordon II (RB, doubtful) |
-| DEN at NYJ | DEN 63% | 4.3 | DEN by 3 | - |
+| DEN at NYJ | DEN 62% | 4.1 | DEN by 3 | - |
 | HOU at WAS | HOU 51% | 0.2 | HOU by 3 | - |
 | IND at PHI | IND 54% | 1.3 | PHI by 3 | CAUTION: disagrees with line |
 | KC at CIN | KC 51% | 0.2 | KC by 2.5 | - |
