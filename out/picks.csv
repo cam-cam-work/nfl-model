@@ -1,2 +1,2 @@
 game_id,espn,season,week,gameday,gametime,away,home,pick,win_prob,margin,home_win_prob,pred_margin_home,spread_home,flag_vs_line,flag_new_qb,flag_wet,precip_chance,forecast,flag_key_player,key_player_note,away_qb,home_qb,line_source
-2026_14_PIT_JAX,401873123,2026,14,2026-12-14,20:15,PIT,JAX,JAX,0.669,5.6,0.669,5.6,6.0,False,False,True,59,Showers And Thunderstorms Likely,False,,Mason Rudolph,Trevor Lawrence,nflverse
+2026_14_PIT_JAX,401873123,2026,14,2026-12-14,20:15,PIT,JAX,JAX,0.669,5.6,0.669,5.6,5.5,False,False,True,59,Showers And Thunderstorms Likely,False,,Mason Rudolph,Trevor Lawrence,nflverse

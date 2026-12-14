@@ -1,2 +1,2 @@
 game_id,espn,season,week,gameday,gametime,location,away_team,home_team,pred_margin,home_win_prob,spread_line,market_home_prob,any_qb_change,elo_h,elo_a,roof,away_qb_name,home_qb_name,d_qb_val,d_inj_out,rest_diff,d_f_pt_margin,wx_known
-2026_14_PIT_JAX,401873123,2026,14,2026-12-14,20:15,Home,PIT,JAX,5.612250812471961,0.6689371488608701,6.0,0.6716393567181147,0,1608.8135909934638,1582.8644057142362,outdoors,Mason Rudolph,Trevor Lawrence,3.9589408074665116,-2.0,0,5.788234913820071,0
+2026_14_PIT_JAX,401873123,2026,14,2026-12-14,20:15,Home,PIT,JAX,5.612250812471961,0.6689371488608701,5.5,0.6581456062996048,0,1608.8135909934638,1582.8644057142362,outdoors,Mason Rudolph,Trevor Lawrence,3.9589408074665116,-2.0,0,5.788234913820071,0

@@ -27,4 +27,4 @@ game_id,espn,season,week,gameday,gametime,away,home,pick,win_prob,margin,home_wi
 2026_14_LA_SF,401873120,2026,14,2026-12-13,16:25,LA,SF,SF,0.658,5.2,0.658,5.2,5.5,False,False,False,0.0,Sunny,Matthew Stafford,Brock Purdy,nflverse,2026-12-13 17:42 UTC,False,
 2026_14_NYG_SEA,401873121,2026,14,2026-12-13,16:25,NYG,SEA,SEA,0.657,5.2,0.657,5.2,9.5,False,False,True,83.0,Light Rain,J.J. McCarthy,Sam Darnold,nflverse,2026-12-13 17:42 UTC,False,
 2026_14_BUF_GB,401873122,2026,14,2026-12-13,20:20,BUF,GB,BUF,0.622,4.0,0.378,-4.0,-2.5,False,False,False,0.0,Mostly Clear,Josh Allen,Jordan Love,nflverse,2026-12-13 17:42 UTC,False,
-2026_14_PIT_JAX,401873123,2026,14,2026-12-14,20:15,PIT,JAX,JAX,0.669,5.6,0.669,5.6,6.0,False,False,True,59.0,Showers And Thunderstorms Likely,Mason Rudolph,Trevor Lawrence,nflverse,2026-12-14 19:52 UTC,False,
+2026_14_PIT_JAX,401873123,2026,14,2026-12-14,20:15,PIT,JAX,JAX,0.669,5.6,0.669,5.6,5.5,False,False,True,59.0,Showers And Thunderstorms Likely,Mason Rudolph,Trevor Lawrence,nflverse,2026-12-14 23:10 UTC,False,

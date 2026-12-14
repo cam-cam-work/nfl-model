@@ -22,7 +22,7 @@ Home team always                775  0.537   0.6910 0.2489  11.03 | 0.547  0.535
 standardized coefficients (points of margin per 1 sd):
 {"d_f_pt_margin": 1.882, "elo_diff": 1.598, "d_qb_rush_ypg": 1.2, "d_o_sack_rate": -0.958, "d_qb_ypa": 0.861, "d_qb_val": 0.844, "d_inj_out": -0.665, "d_qb_starts": 0.604, "d_out_skill_yards": -0.584, "d_qb_change": -0.499, "rest_diff": 0.363, "neutral": -0.103}
    gameday away_team home_team  pred_margin  home_win_prob  spread_line  market_home_prob  d_inj_out  d_qb_val
-2026-12-14       PIT       JAX        5.612          0.669          6.0             0.672       -2.0     3.959
+2026-12-14       PIT       JAX        5.612          0.669          5.5             0.658       -2.0     3.959
 best scoring quarter counts: {'Q2': 18, 'Q4': 14} | best half: {'2nd': 17, '1st': 15}
 {'elo_diff': 1.598, 'neutral': -0.103, 'd_f_pt_margin': 1.882, 'd_qb_val': 0.844, 'd_qb_starts': 0.604, 'd_qb_change': -0.499, 'd_qb_ypa': 0.861, 'd_qb_rush_ypg': 1.2, 'd_o_sack_rate': -0.958, 'd_inj_out': -0.665, 'd_out_skill_yards': -0.584, 'rest_diff': 0.363}
 blend model weight 0.25 acc 0.681
