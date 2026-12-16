@@ -41,6 +41,10 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python scripts/odds_api.py out odds/lines_log.csv
       - run: python scripts/key_players.py data out
+      - name: Kickoff forecasts
+        run: python scripts/weather.py out || echo "forecast step failed; continuing without it"
+      - name: Total points (with rain and snow)
+        run: python scripts/totals.py data out || echo "totals step failed; continuing without it"
       - run: python scripts/make_picks.py out
       - run: python scripts/record.py data out
       - name: Save results
