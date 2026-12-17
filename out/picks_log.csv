@@ -28,19 +28,19 @@ game_id,espn,season,week,gameday,gametime,away,home,pick,win_prob,margin,home_wi
 2026_14_NYG_SEA,401873121,2026,14,2026-12-13,16:25,NYG,SEA,SEA,0.657,5.2,0.657,5.2,9.5,False,False,True,83.0,Light Rain,J.J. McCarthy,Sam Darnold,nflverse,2026-12-13 17:42 UTC,False,
 2026_14_BUF_GB,401873122,2026,14,2026-12-13,20:20,BUF,GB,BUF,0.622,4.0,0.378,-4.0,-2.5,False,False,False,0.0,Mostly Clear,Josh Allen,Jordan Love,nflverse,2026-12-13 17:42 UTC,False,
 2026_14_PIT_JAX,401873123,2026,14,2026-12-14,20:15,PIT,JAX,JAX,0.669,5.6,0.669,5.6,5.5,False,False,True,59.0,Showers And Thunderstorms Likely,Mason Rudolph,Trevor Lawrence,nflverse,2026-12-14 23:10 UTC,False,
-2026_15_SF_LAC,401873124,2026,15,2026-12-17,20:15,SF,LAC,SF,0.814,11.5,0.186,-11.5,-11.5,False,False,False,,,Brock Purdy,Justin Herbert,nflverse,2026-12-15 12:01 UTC,False,
-2026_15_SEA_PHI,401873125,2026,15,2026-12-19,17:00,SEA,PHI,SEA,0.753,8.8,0.247,-8.8,-11.5,False,False,False,0.0,Mostly Sunny,Sam Darnold,Joe Milton III,nflverse,2026-12-15 12:01 UTC,False,
-2026_15_CHI_BUF,401873126,2026,15,2026-12-19,20:20,CHI,BUF,BUF,0.695,6.5,0.695,6.5,2.5,False,False,False,15.0,Slight Chance Snow Showers,Caleb Williams,Josh Allen,nflverse,2026-12-15 12:01 UTC,False,
-2026_15_ATL_WAS,401873127,2026,15,2026-12-20,13:00,ATL,WAS,WAS,0.637,4.5,0.637,4.5,5.5,False,False,False,5.0,Mostly Sunny,Andy Dalton,Jayden Daniels,nflverse,2026-12-15 12:01 UTC,False,
-2026_15_BAL_PIT,401873128,2026,15,2026-12-20,13:00,BAL,PIT,PIT,0.603,3.4,0.603,3.4,2.5,False,False,False,24.0,Slight Chance Light Snow,Jacoby Brissett,Mason Rudolph,nflverse,2026-12-15 12:01 UTC,False,
-2026_15_CIN_CAR,401873129,2026,15,2026-12-20,13:00,CIN,CAR,CIN,0.648,4.9,0.352,-4.9,-3.5,False,False,False,8.0,Mostly Sunny,Joe Burrow,Bryce Young,nflverse,2026-12-15 12:01 UTC,False,
-2026_15_CLE_NYG,401873130,2026,15,2026-12-20,13:00,CLE,NYG,NYG,0.559,1.9,0.559,1.9,2.5,False,False,False,7.0,Mostly Sunny,Shedeur Sanders,J.J. McCarthy,nflverse,2026-12-15 12:01 UTC,False,
-2026_15_IND_TEN,401873131,2026,15,2026-12-20,13:00,IND,TEN,IND,0.567,2.2,0.433,-2.2,1.5,True,False,False,2.0,Sunny,Anthony Richardson,Cam Ward,nflverse,2026-12-15 12:01 UTC,False,
-2026_15_JAX_HOU,401873132,2026,15,2026-12-20,13:00,JAX,HOU,JAX,0.525,0.8,0.475,-0.8,1.5,True,False,False,,,Trevor Lawrence,C.J. Stroud,nflverse,2026-12-15 12:01 UTC,True,"Trevor Lawrence (QB, questionable)"
-2026_15_MIA_GB,401873133,2026,15,2026-12-20,13:00,MIA,GB,GB,0.822,11.9,0.822,11.9,13.5,False,False,False,5.0,Mostly Sunny,Kyle McCord,Jordan Love,nflverse,2026-12-15 12:01 UTC,True,"Ollie Gordon II (RB, out)"
-2026_15_NO_TB,401873134,2026,15,2026-12-20,13:00,NO,TB,TB,0.675,5.8,0.675,5.8,6.5,False,False,False,15.0,Isolated Rain Showers,Spencer Rattler,Baker Mayfield,nflverse,2026-12-15 12:01 UTC,True,"Tyler Shough (QB, out)"
-2026_15_NYJ_ARI,401873135,2026,15,2026-12-20,16:05,NYJ,ARI,NYJ,0.576,2.5,0.424,-2.5,-3.5,False,False,False,,,Geno Smith,Kedon Slovis,nflverse,2026-12-15 12:01 UTC,False,
-2026_15_DAL_LA,401873136,2026,15,2026-12-20,16:25,DAL,LA,LA,0.588,2.9,0.588,2.9,3.5,False,False,False,,,Dak Prescott,Matthew Stafford,nflverse,2026-12-15 12:01 UTC,True,"CeeDee Lamb (WR, questionable); Javonte Williams (RB, questionable)"
-2026_15_DEN_LV,401873137,2026,15,2026-12-20,16:25,DEN,LV,DEN,0.737,8.1,0.263,-8.1,-6.5,False,False,False,,,Bo Nix,Fernando Mendoza,nflverse,2026-12-15 12:01 UTC,False,
-2026_15_DET_MIN,401873138,2026,15,2026-12-20,20:20,DET,MIN,MIN,0.552,1.7,0.552,1.7,3.5,False,False,False,,,Jared Goff,Kirk Cousins,nflverse,2026-12-15 12:01 UTC,True,"Jahmyr Gibbs (RB, out)"
-2026_15_NE_KC,401873139,2026,15,2026-12-21,20:15,NE,KC,KC,0.721,7.5,0.721,7.5,10.5,False,False,False,,,Tommy DeVito,Patrick Mahomes,nflverse,2026-12-15 12:01 UTC,True,"Tommy DeVito (QB, questionable); Patrick Mahomes (QB, questionable)"
+2026_15_SF_LAC,401873124,2026,15,2026-12-17,20:15,SF,LAC,SF,0.791,10.4,0.209,-10.4,-10.0,False,False,False,,,Brock Purdy,Justin Herbert,nflverse,2026-12-17 21:36 UTC,False,
+2026_15_SEA_PHI,401873125,2026,15,2026-12-19,17:00,SEA,PHI,SEA,0.774,9.7,0.226,-9.7,-11.5,False,False,False,0.0,Sunny,Sam Darnold,Joe Milton III,nflverse,2026-12-17 21:36 UTC,False,
+2026_15_CHI_BUF,401873126,2026,15,2026-12-19,20:20,CHI,BUF,BUF,0.663,5.4,0.663,5.4,3.0,False,False,False,11.0,Mostly Cloudy,Caleb Williams,Josh Allen,nflverse,2026-12-17 21:36 UTC,False,
+2026_15_ATL_WAS,401873127,2026,15,2026-12-20,13:00,ATL,WAS,WAS,0.636,4.5,0.636,4.5,5.5,False,False,False,0.0,Mostly Sunny,Andy Dalton,Jayden Daniels,nflverse,2026-12-17 21:36 UTC,False,
+2026_15_BAL_PIT,401873128,2026,15,2026-12-20,13:00,BAL,PIT,PIT,0.611,3.6,0.611,3.6,2.5,False,False,False,2.0,Partly Sunny,Jacoby Brissett,Mason Rudolph,nflverse,2026-12-17 21:36 UTC,True,"Zay Flowers (WR, questionable)"
+2026_15_CIN_CAR,401873129,2026,15,2026-12-20,13:00,CIN,CAR,CIN,0.639,4.6,0.361,-4.6,-3.5,False,False,False,0.0,Sunny,Joe Burrow,Bryce Young,nflverse,2026-12-17 21:36 UTC,True,"Joe Burrow (QB, questionable)"
+2026_15_CLE_NYG,401873130,2026,15,2026-12-20,13:00,CLE,NYG,NYG,0.514,0.4,0.514,0.4,3.0,False,False,False,2.0,Sunny,Shedeur Sanders,J.J. McCarthy,nflverse,2026-12-17 21:36 UTC,False,
+2026_15_IND_TEN,401873131,2026,15,2026-12-20,13:00,IND,TEN,IND,0.589,2.9,0.411,-2.9,-1.5,False,False,False,0.0,Sunny,Anthony Richardson,Cam Ward,nflverse,2026-12-17 21:36 UTC,False,
+2026_15_JAX_HOU,401873132,2026,15,2026-12-20,13:00,JAX,HOU,JAX,0.568,2.2,0.432,-2.2,3.0,True,False,False,,,Trevor Lawrence,C.J. Stroud,nflverse,2026-12-17 21:36 UTC,True,"Trevor Lawrence (QB, questionable)"
+2026_15_MIA_GB,401873133,2026,15,2026-12-20,13:00,MIA,GB,GB,0.816,11.6,0.816,11.6,13.5,False,False,False,1.0,Partly Sunny,Kyle McCord,Jordan Love,nflverse,2026-12-17 21:36 UTC,True,"Ollie Gordon II (RB, questionable); Christian Watson (WR, questionable)"
+2026_15_NO_TB,401873134,2026,15,2026-12-20,13:00,NO,TB,TB,0.703,6.8,0.703,6.8,6.5,False,False,False,0.0,Partly Sunny,Spencer Rattler,Baker Mayfield,nflverse,2026-12-17 21:36 UTC,True,"Tyler Shough (QB, out); Bucky Irving (RB, questionable)"
+2026_15_NYJ_ARI,401873135,2026,15,2026-12-20,16:05,NYJ,ARI,NYJ,0.504,0.1,0.496,-0.1,-5.5,False,False,False,,,Geno Smith,Kedon Slovis,nflverse,2026-12-17 21:36 UTC,False,
+2026_15_DAL_LA,401873136,2026,15,2026-12-20,16:25,DAL,LA,LA,0.57,2.3,0.57,2.3,3.5,False,False,False,,,Dak Prescott,Matthew Stafford,nflverse,2026-12-17 21:36 UTC,False,
+2026_15_DEN_LV,401873137,2026,15,2026-12-20,16:25,DEN,LV,DEN,0.729,7.8,0.271,-7.8,-7.0,False,False,False,,,Bo Nix,Fernando Mendoza,nflverse,2026-12-17 21:36 UTC,False,
+2026_15_DET_MIN,401873138,2026,15,2026-12-20,20:20,DET,MIN,MIN,0.511,0.4,0.511,0.4,4.5,False,False,False,,,Jared Goff,Kirk Cousins,nflverse,2026-12-17 21:36 UTC,True,"Jahmyr Gibbs (RB, questionable)"
+2026_15_NE_KC,401873139,2026,15,2026-12-21,20:15,NE,KC,KC,0.737,8.1,0.737,8.1,10.5,False,False,False,0.0,Partly Cloudy,Tommy DeVito,Patrick Mahomes,nflverse,2026-12-17 21:36 UTC,True,"Tommy DeVito (QB, questionable); Patrick Mahomes (QB, questionable)"
