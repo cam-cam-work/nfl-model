@@ -4,7 +4,7 @@ ATL,00-0037238,Drake London,WR,0.272,
 ATL,00-0038542,Bijan Robinson,RB,0.337,
 ATL,00-0039917,Michael Penix Jr.,QB,0.057,
 BAL,00-0034975,Justice Hill,RB,0.215,
-BAL,00-0039064,Zay Flowers,WR,0.202,Questionable
+BAL,00-0039064,Zay Flowers,WR,0.202,
 BAL,00-0033119,Jacoby Brissett,QB,0.004,
 BUF,00-0037248,James Cook,RB,0.302,
 BUF,00-0034857,Josh Allen,QB,0.083,
@@ -13,7 +13,7 @@ CAR,00-0039150,Bryce Young,QB,0.004,
 CHI,00-0039919,Rome Odunze,WR,0.214,
 CHI,00-0039918,Caleb Williams,QB,0.028,
 CIN,00-0036900,Ja'Marr Chase,WR,0.309,
-CIN,00-0036442,Joe Burrow,QB,0.031,Questionable
+CIN,00-0036442,Joe Burrow,QB,0.031,
 CLE,00-0033537,Deshaun Watson,QB,0.033,
 DAL,00-0036358,CeeDee Lamb,WR,0.281,
 DAL,00-0036997,Javonte Williams,RB,0.207,
@@ -21,28 +21,26 @@ DAL,00-0033077,Dak Prescott,QB,0.031,
 DEN,00-0041496,Jonah Coleman,RB,0.263,
 DEN,00-0039732,Bo Nix,QB,0.013,
 DET,00-0036963,Amon-Ra St. Brown,WR,0.21,
-DET,00-0039139,Jahmyr Gibbs,RB,0.332,Questionable
+DET,00-0039139,Jahmyr Gibbs,RB,0.332,
 DET,00-0033106,Jared Goff,QB,0.019,
-GB,00-0038124,Christian Watson,WR,0.24,Questionable
+GB,00-0038124,Christian Watson,WR,0.24,
 GB,00-0040667,Matthew Golden,WR,0.26,
 GB,00-0036264,Jordan Love,QB,0.009,
 HOU,00-0039163,C.J. Stroud,QB,0.049,
 IND,00-0036223,Jonathan Taylor,RB,0.309,
 IND,00-0035710,Daniel Jones,QB,0.017,
-JAX,00-0036971,Trevor Lawrence,QB,0.039,Questionable
+JAX,00-0036971,Trevor Lawrence,QB,0.039,Out
 KC,00-0041013,Emmett Johnson,RB,0.209,
-KC,00-0033873,Patrick Mahomes,QB,0.032,Questionable
+KC,00-0033873,Patrick Mahomes,QB,0.032,
 LA,00-0039738,Blake Corum,RB,0.323,
 LA,00-0026498,Matthew Stafford,QB,0.003,
-LAC,00-0040666,Omarion Hampton,RB,0.257,
-LAC,00-0036355,Justin Herbert,QB,0.085,
 LV,00-0040122,Ashton Jeanty,RB,0.274,
 LV,00-0041562,Fernando Mendoza,QB,0.039,
 MIA,00-0040198,Ollie Gordon II,RB,0.233,Questionable
 MIA,00-0040014,Kyle McCord,QB,0.025,
 MIN,00-0036322,Justin Jefferson,WR,0.296,
 MIN,00-0029604,Kirk Cousins,QB,0.006,
-NE,00-0036875,Rhamondre Stevenson,RB,0.245,
+NE,00-0036875,Rhamondre Stevenson,RB,0.245,Questionable
 NE,00-0038476,Tommy DeVito,QB,0.034,Questionable
 NO,00-0037239,Chris Olave,WR,0.249,
 NO,00-0040743,Tyler Shough,QB,0.062,Out
@@ -53,11 +51,9 @@ PHI,00-0039398,Joe Milton III,QB,0.056,
 PIT,00-0037228,Jaylen Warren,RB,0.226,
 PIT,00-0023459,Aaron Rodgers,QB,0.015,
 SEA,00-0038543,Jaxon Smith-Njigba,WR,0.342,
-SEA,00-0039165,Zach Charbonnet,RB,0.248,
+SEA,00-0039165,Zach Charbonnet,RB,0.248,Questionable
 SEA,00-0034869,Sam Darnold,QB,0.027,
-SF,00-0033280,Christian McCaffrey,RB,0.277,
-SF,00-0037834,Brock Purdy,QB,0.039,
-TB,00-0039361,Bucky Irving,RB,0.332,Questionable
+TB,00-0039361,Bucky Irving,RB,0.332,Out
 TB,00-0034855,Baker Mayfield,QB,0.041,
 TEN,00-0035261,Tony Pollard,RB,0.271,
 TEN,00-0041438,Carnell Tate,WR,0.216,

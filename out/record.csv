@@ -28,3 +28,4 @@ season,week,gameday,away,home,pick,win_prob,winner,model_hit,line_pick,line_hit,
 2026,14,2026-12-13,NYG,SEA,SEA,0.657,SEA,True,SEA,1.0,5.2,28.0,22.8,False,False,True,False,401873121
 2026,14,2026-12-13,BUF,GB,BUF,0.622,BUF,True,BUF,1.0,-4.0,-3.0,1.0,False,False,False,False,401873122
 2026,14,2026-12-14,PIT,JAX,JAX,0.669,JAX,True,JAX,1.0,5.6,18.0,12.4,False,False,True,False,401873123
+2026,15,2026-12-17,SF,LAC,SF,0.791,SF,True,SF,1.0,-10.4,-10.0,0.4,False,False,False,False,401873124
