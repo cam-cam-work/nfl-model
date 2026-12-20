@@ -14,11 +14,11 @@ Elo only                        779  0.657   0.6200 0.2157   9.96 | 0.670  0.648
 + starters out, weighted (v4 model)  779  0.656   0.6114 0.2117   9.79 | 0.702  0.609  0.657
 v2 + starters (no quarters)     779  0.664   0.6112 0.2115   9.77 | 0.705  0.623  0.662
 pruned (v5 model, 12 inputs)    779  0.671   0.6071 0.2096   9.74 | 0.712  0.630  0.671
-v5 model (boosted trees)        779  0.660   0.6166 0.2137   9.90 | 0.688  0.627  0.667
+v5 model (boosted trees)        779  0.664   0.6165 0.2136   9.90 | 0.698  0.623  0.671
 Betting line                    779  0.682   0.6036 0.2081   9.59 | 0.705  0.658  0.681
 Home team always                779  0.537   0.6910 0.2489  11.03 | 0.547  0.535  0.524
 {"share_agree": 0.8613607188703466, "acc_when_agree": 0.7049180327868853, "n_disagree": 108, "model_acc_when_disagree": 0.46296296296296297}
-[{"bucket": "(0.5, 0.55]", "n": 147, "avg_conf": 0.5263107062181874, "hit_rate": 0.5034013605442177}, {"bucket": "(0.55, 0.6]", "n": 149, "avg_conf": 0.5741844997834026, "hit_rate": 0.5637583892617449}, {"bucket": "(0.6, 0.7]", "n": 266, "avg_conf": 0.6445229979768837, "hit_rate": 0.7218045112781954}, {"bucket": "(0.7, 0.8]", "n": 150, "avg_conf": 0.7443971342965803, "hit_rate": 0.7666666666666667}, {"bucket": "(0.8, 1.0]", "n": 67, "avg_conf": 0.842077153006016, "hit_rate": 0.8656716417910447}]
+[{"bucket": "(0.5, 0.55]", "n": 147, "avg_conf": 0.5263107062181874, "hit_rate": 0.5034013605442177}, {"bucket": "(0.55, 0.6]", "n": 149, "avg_conf": 0.5741844997834026, "hit_rate": 0.5637583892617449}, {"bucket": "(0.6, 0.7]", "n": 266, "avg_conf": 0.6445229979768838, "hit_rate": 0.7218045112781954}, {"bucket": "(0.7, 0.8]", "n": 150, "avg_conf": 0.7443971342965803, "hit_rate": 0.7666666666666667}, {"bucket": "(0.8, 1.0]", "n": 67, "avg_conf": 0.8420771530060162, "hit_rate": 0.8656716417910447}]
 standardized coefficients (points of margin per 1 sd):
 {"d_f_pt_margin": 1.889, "elo_diff": 1.591, "d_qb_rush_ypg": 1.202, "d_o_sack_rate": -0.96, "d_qb_ypa": 0.86, "d_qb_val": 0.848, "d_inj_out": -0.673, "d_qb_starts": 0.606, "d_out_skill_yards": -0.574, "d_qb_change": -0.497, "rest_diff": 0.363, "neutral": -0.104}
    gameday away_team home_team  pred_margin  home_win_prob  spread_line  market_home_prob  d_inj_out  d_qb_val

@@ -5,7 +5,7 @@ game_id,espn,season,week,gameday,gametime,away,home,pick,win_prob,margin,home_wi
 2026_15_CLE_NYG,401873130,2026,15,2026-12-20,13:00,CLE,NYG,NYG,0.553,1.7,0.553,1.7,2.5,False,False,False,0.0,Sunny,False,,Shedeur Sanders,J.J. McCarthy,nflverse,41.0,9.0,43.3,40.5
 2026_15_IND_TEN,401873131,2026,15,2026-12-20,13:00,IND,TEN,IND,0.569,2.2,0.431,-2.2,1.5,True,False,False,0.0,Sunny,False,,Anthony Richardson,Cam Ward,nflverse,55.0,10.0,44.4,47.5
 2026_15_JAX_HOU,401873132,2026,15,2026-12-20,13:00,JAX,HOU,JAX,0.563,2.0,0.437,-2.0,3.5,True,False,False,,,True,"Trevor Lawrence (QB, out)",Trevor Lawrence,C.J. Stroud,nflverse,,,44.9,40.5
-2026_15_MIA_GB,401873133,2026,15,2026-12-20,13:00,MIA,GB,GB,0.832,12.4,0.832,12.4,13.5,False,False,True,60.0,Light Rain Likely,True,"Ollie Gordon II (RB, out)",Kyle McCord,Jordan Love,nflverse,39.0,8.0,41.8,45.5
+2026_15_MIA_GB,401873133,2026,15,2026-12-20,13:00,MIA,GB,GB,0.832,12.4,0.832,12.4,13.5,False,False,True,54.0,Chance Light Rain,True,"Ollie Gordon II (RB, out)",Kyle McCord,Jordan Love,nflverse,39.0,8.0,42.1,45.5
 2026_15_NO_TB,401873134,2026,15,2026-12-20,13:00,NO,TB,TB,0.668,5.6,0.668,5.6,6.5,False,False,False,0.0,Partly Sunny,True,"Tyler Shough (QB, out); Bucky Irving (RB, out)",Spencer Rattler,Baker Mayfield,nflverse,64.0,6.0,43.7,43.5
 2026_15_NYJ_ARI,401873135,2026,15,2026-12-20,16:05,NYJ,ARI,NYJ,0.504,0.1,0.496,-0.1,-4.5,False,False,False,,,False,,Geno Smith,Kedon Slovis,nflverse,,,45.6,42.5
 2026_15_DAL_LA,401873136,2026,15,2026-12-20,16:25,DAL,LA,LA,0.56,1.9,0.56,1.9,3.5,False,False,False,,,False,,Dak Prescott,Matthew Stafford,nflverse,,,52.7,51.5
