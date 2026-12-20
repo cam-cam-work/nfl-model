@@ -1,0 +1,10 @@
+{
+ "games": 1904,
+ "model_miss": 10.54,
+ "line_miss": 10.33,
+ "wet_games": 109,
+ "wet_model_miss": 10.32,
+ "wet_line_miss": 10.77,
+ "wet_under_rate": 0.673,
+ "rain_effect_points": -4.27
+}

@@ -1,0 +1,14 @@
+game_id,precip_chance,forecast,temp_f,wind_mph
+2026_15_ATL_WAS,1.0,Mostly Sunny,46.0,7.0
+2026_15_BAL_PIT,2.0,Partly Sunny,43.0,10.0
+2026_15_CIN_CAR,0.0,Sunny,50.0,7.0
+2026_15_CLE_NYG,0.0,Sunny,41.0,9.0
+2026_15_IND_TEN,0.0,Sunny,55.0,10.0
+2026_15_JAX_HOU,,,,
+2026_15_MIA_GB,60.0,Light Rain Likely,39.0,8.0
+2026_15_NO_TB,0.0,Partly Sunny,64.0,6.0
+2026_15_NYJ_ARI,,,,
+2026_15_DAL_LA,,,,
+2026_15_DEN_LV,,,,
+2026_15_DET_MIN,,,,
+2026_15_NE_KC,0.0,Partly Cloudy,58.0,20.0
