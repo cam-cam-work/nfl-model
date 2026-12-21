@@ -1,2 +1,2 @@
 game_id,espn,season,week,gameday,gametime,away,home,pick,win_prob,margin,home_win_prob,pred_margin_home,spread_home,flag_vs_line,flag_new_qb,flag_wet,precip_chance,forecast,flag_key_player,key_player_note,away_qb,home_qb,line_source,temp_f,wind_mph,pred_total,total_line
-2026_15_NE_KC,401873139,2026,15,2026-12-21,20:15,NE,KC,KC,0.737,8.2,0.737,8.2,10.5,False,False,False,0,Mostly Cloudy,True,"Tommy DeVito (QB, questionable)",Tommy DeVito,Patrick Mahomes,nflverse,60,20.0,39.0,37.5
+2026_15_NE_KC,401873139,2026,15,2026-12-21,20:15,NE,KC,KC,0.73,7.9,0.73,7.9,10.5,False,False,False,0,Mostly Cloudy,True,"Tommy DeVito (QB, questionable)",Tommy DeVito,Patrick Mahomes,nflverse,56,20.0,38.9,36.5

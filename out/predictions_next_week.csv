@@ -1,2 +1,2 @@
 game_id,espn,season,week,gameday,gametime,location,away_team,home_team,pred_margin,home_win_prob,spread_line,market_home_prob,any_qb_change,elo_h,elo_a,roof,away_qb_name,home_qb_name,d_qb_val,d_inj_out,rest_diff,d_f_pt_margin,wx_known
-2026_15_NE_KC,401873139,2026,15,2026-12-21,20:15,Home,NE,KC,8.158178453079794,0.7374647803196641,10.5,0.7816499846386211,0,1594.79452415444,1566.2065693313814,outdoors,Tommy DeVito,Patrick Mahomes,5.538045352612929,-3.0,-3,3.3270341263263905,0
+2026_15_NE_KC,401873139,2026,15,2026-12-21,20:15,Home,NE,KC,7.869588239641399,0.7300839280171644,10.5,0.7816499846386211,0,1594.79452415444,1566.2065693313814,outdoors,Tommy DeVito,Patrick Mahomes,5.538045352612929,-2.0,-3,3.3270341263263905,0
