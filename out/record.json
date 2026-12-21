@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-20 17:34 UTC",
+ "updated": "2026-12-21 13:15 UTC",
  "tracking_since": "2026 week 13",
  "overall": {
-  "games": 32,
-  "model_wins": 23,
-  "model_losses": 9,
-  "model_pct": 0.719,
-  "line_wins": 22,
-  "line_losses": 10,
-  "line_pct": 0.688,
-  "avg_miss_pts": 9.4
+  "games": 43,
+  "model_wins": 29,
+  "model_losses": 14,
+  "model_pct": 0.674,
+  "line_wins": 28,
+  "line_losses": 15,
+  "line_pct": 0.651,
+  "avg_miss_pts": 9.8
  },
  "caution_flag": {
-  "games": 3,
-  "model_wins": 2,
-  "model_losses": 1,
-  "model_pct": 0.667,
-  "line_wins": 1,
-  "line_losses": 2,
-  "line_pct": 0.333,
-  "avg_miss_pts": 13.5
+  "games": 5,
+  "model_wins": 3,
+  "model_losses": 2,
+  "model_pct": 0.6,
+  "line_wins": 2,
+  "line_losses": 3,
+  "line_pct": 0.4,
+  "avg_miss_pts": 10.5
  },
  "new_qb_note": {
   "games": 7,
@@ -32,34 +32,34 @@
   "avg_miss_pts": 9.7
  },
  "wet_note": {
-  "games": 8,
-  "model_wins": 6,
+  "games": 9,
+  "model_wins": 7,
   "model_losses": 2,
-  "model_pct": 0.75,
-  "line_wins": 5,
+  "model_pct": 0.778,
+  "line_wins": 6,
   "line_losses": 3,
-  "line_pct": 0.625,
-  "avg_miss_pts": 15.1
+  "line_pct": 0.667,
+  "avg_miss_pts": 14.4
  },
  "key_player_note": {
-  "games": 4,
-  "model_wins": 4,
-  "model_losses": 0,
-  "model_pct": 1.0,
-  "line_wins": 4,
-  "line_losses": 0,
-  "line_pct": 1.0,
-  "avg_miss_pts": 5.5
+  "games": 7,
+  "model_wins": 6,
+  "model_losses": 1,
+  "model_pct": 0.857,
+  "line_wins": 5,
+  "line_losses": 2,
+  "line_pct": 0.714,
+  "avg_miss_pts": 7.5
  },
  "no_flags": {
-  "games": 13,
-  "model_wins": 9,
-  "model_losses": 4,
-  "model_pct": 0.692,
-  "line_wins": 9,
-  "line_losses": 4,
-  "line_pct": 0.692,
-  "avg_miss_pts": 7.0
+  "games": 20,
+  "model_wins": 13,
+  "model_losses": 7,
+  "model_pct": 0.65,
+  "line_wins": 13,
+  "line_losses": 7,
+  "line_pct": 0.65,
+  "avg_miss_pts": 8.5
  },
  "by_week": [
   {
@@ -89,14 +89,14 @@
   {
    "season": 2026,
    "week": 15,
-   "games": 3,
-   "model_wins": 3,
-   "model_losses": 0,
-   "model_pct": 1.0,
-   "line_wins": 3,
-   "line_losses": 0,
-   "line_pct": 1.0,
-   "avg_miss_pts": 0.7
+   "games": 14,
+   "model_wins": 9,
+   "model_losses": 5,
+   "model_pct": 0.643,
+   "line_wins": 9,
+   "line_losses": 5,
+   "line_pct": 0.643,
+   "avg_miss_pts": 8.6
   }
  ]
 }
