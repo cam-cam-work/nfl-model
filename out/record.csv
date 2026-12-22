@@ -42,3 +42,4 @@ season,week,gameday,away,home,pick,win_prob,winner,model_hit,line_pick,line_hit,
 2026,15,2026-12-20,DAL,LA,LA,0.56,LA,True,LA,1.0,1.9,7.0,5.1,False,False,False,False,401873136
 2026,15,2026-12-20,DEN,LV,DEN,0.721,DEN,True,DEN,1.0,-7.5,-1.0,6.5,False,False,False,False,401873137
 2026,15,2026-12-20,DET,MIN,MIN,0.579,DET,False,MIN,0.0,2.6,-3.0,5.6,False,False,False,False,401873138
+2026,15,2026-12-21,NE,KC,KC,0.73,NE,False,KC,0.0,7.9,-3.0,10.9,False,False,False,True,401873139
