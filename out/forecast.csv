@@ -1,17 +1,17 @@
 game_id,precip_chance,forecast,temp_f,wind_mph
-2026_16_HOU_PHI,95.0,Light Rain,57.0,10.0
-2026_16_GB_CHI,0.0,Sunny,32.0,20.0
-2026_16_BUF_DEN,0.0,Mostly Sunny,52.0,3.0
-2026_16_LA_SEA,10.0,Partly Sunny,45.0,7.0
+2026_16_HOU_PHI,99.0,Rain,56.0,10.0
+2026_16_GB_CHI,0.0,Sunny,29.0,20.0
+2026_16_BUF_DEN,0.0,Partly Sunny,53.0,3.0
+2026_16_LA_SEA,3.0,Partly Sunny,46.0,7.0
 2026_16_CIN_IND,,,,
 2026_16_WAS_MIN,,,,
 2026_16_ARI_NO,,,,
-2026_16_CAR_PIT,23.0,Slight Chance Rain And Snow,42.0,8.0
-2026_16_CLE_BAL,11.0,Partly Sunny,49.0,6.0
-2026_16_LAC_MIA,17.0,Slight Chance Rain Showers,74.0,12.0
-2026_16_NE_NYJ,9.0,Partly Sunny,48.0,5.0
+2026_16_CAR_PIT,40.0,Chance Light Rain,42.0,3.0
+2026_16_CLE_BAL,14.0,Mostly Cloudy,46.0,5.0
+2026_16_LAC_MIA,48.0,Chance Rain Showers,77.0,7.0
+2026_16_NE_NYJ,9.0,Mostly Cloudy,48.0,3.0
 2026_16_TB_ATL,,,,
 2026_16_TEN_LV,,,,
-2026_16_SF_KC,0.0,Sunny,45.0,5.0
+2026_16_SF_KC,0.0,Mostly Sunny,50.0,5.0
 2026_16_JAX_DAL,,,,
 2026_16_NYG_DET,,,,
