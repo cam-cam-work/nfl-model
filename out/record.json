@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-26 01:33 UTC",
+ "updated": "2026-12-26 18:02 UTC",
  "tracking_since": "2026 week 13",
  "overall": {
-  "games": 47,
-  "model_wins": 32,
+  "games": 48,
+  "model_wins": 33,
   "model_losses": 15,
-  "model_pct": 0.681,
-  "line_wins": 31,
+  "model_pct": 0.688,
+  "line_wins": 32,
   "line_losses": 16,
-  "line_pct": 0.66,
-  "avg_miss_pts": 9.2
+  "line_pct": 0.667,
+  "avg_miss_pts": 9.1
  },
  "caution_flag": {
   "games": 5,
@@ -42,14 +42,14 @@
   "avg_miss_pts": 13.0
  },
  "key_player_note": {
-  "games": 9,
-  "model_wins": 7,
+  "games": 10,
+  "model_wins": 8,
   "model_losses": 2,
-  "model_pct": 0.778,
-  "line_wins": 6,
+  "model_pct": 0.8,
+  "line_wins": 7,
   "line_losses": 3,
-  "line_pct": 0.667,
-  "avg_miss_pts": 7.1
+  "line_pct": 0.7,
+  "avg_miss_pts": 6.9
  },
  "no_flags": {
   "games": 22,
@@ -101,14 +101,14 @@
   {
    "season": 2026,
    "week": 16,
-   "games": 3,
-   "model_wins": 3,
+   "games": 4,
+   "model_wins": 4,
    "model_losses": 0,
    "model_pct": 1.0,
-   "line_wins": 3,
+   "line_wins": 4,
    "line_losses": 0,
    "line_pct": 1.0,
-   "avg_miss_pts": 1.1
+   "avg_miss_pts": 2.1
   }
  ]
 }
