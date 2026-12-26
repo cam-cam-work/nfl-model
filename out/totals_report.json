@@ -1,10 +1,10 @@
 {
- "games": 1918,
- "model_miss": 10.53,
+ "games": 1920,
+ "model_miss": 10.52,
  "line_miss": 10.32,
  "wet_games": 111,
  "wet_model_miss": 10.27,
  "wet_line_miss": 10.72,
  "wet_under_rate": 0.679,
- "rain_effect_points": -4.33
+ "rain_effect_points": -4.32
 }
