@@ -1,13 +1,11 @@
 game_id,precip_chance,forecast,temp_f,wind_mph
-2026_16_CIN_IND,,,,
-2026_16_WAS_MIN,,,,
 2026_16_ARI_NO,,,,
-2026_16_CAR_PIT,14.0,Mostly Cloudy,46.0,5.0
-2026_16_CLE_BAL,0.0,Cloudy,45.0,5.0
-2026_16_LAC_MIA,14.0,Mostly Sunny,77.0,3.0
-2026_16_NE_NYJ,1.0,Cloudy,47.0,2.0
+2026_16_CAR_PIT,0.0,Mostly Cloudy,42.0,5.0
+2026_16_CLE_BAL,5.0,Cloudy,45.0,3.0
+2026_16_LAC_MIA,9.0,Partly Sunny,78.0,2.0
+2026_16_NE_NYJ,2.0,Cloudy,47.0,2.0
 2026_16_TB_ATL,,,,
 2026_16_TEN_LV,,,,
-2026_16_SF_KC,0.0,Sunny,46.0,0.0
+2026_16_SF_KC,0.0,Mostly Sunny,47.0,0.0
 2026_16_JAX_DAL,,,,
 2026_16_NYG_DET,,,,
