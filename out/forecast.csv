@@ -1,7 +1,7 @@
 game_id,precip_chance,forecast,temp_f,wind_mph
 2026_16_ARI_NO,,,,
-2026_16_CAR_PIT,0.0,Mostly Cloudy,42.0,5.0
-2026_16_CLE_BAL,5.0,Cloudy,45.0,3.0
+2026_16_CAR_PIT,0.0,Mostly Cloudy,45.0,7.0
+2026_16_CLE_BAL,5.0,Cloudy,44.0,3.0
 2026_16_LAC_MIA,9.0,Partly Sunny,78.0,2.0
 2026_16_NE_NYJ,2.0,Cloudy,47.0,2.0
 2026_16_TB_ATL,,,,
