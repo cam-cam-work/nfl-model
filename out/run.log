@@ -1,29 +1,44 @@
-trained on 2733 games; residual sd 12.8
+trained on 2734 games; residual sd 12.8
 model                             n    acc  logloss  brier    MAE | 2024   2025   2026
-Elo only                        806  0.653   0.6219 0.2165   9.96 | 0.670  0.648  0.637
-+ team form                     806  0.651   0.6242 0.2177   9.96 | 0.688  0.620  0.646
-+ quarterback                   806  0.649   0.6148 0.2134   9.90 | 0.674  0.627  0.646
-+ injuries                      806  0.655   0.6099 0.2110   9.81 | 0.684  0.620  0.662
-+ weather (v1 model)            806  0.666   0.6108 0.2114   9.79 | 0.695  0.630  0.675
-+ pass/run detail               806  0.671   0.6120 0.2119   9.76 | 0.716  0.627  0.671
-+ schedule strength (v2 model)  806  0.671   0.6123 0.2120   9.77 | 0.716  0.623  0.675
-+ halves only                   806  0.670   0.6123 0.2120   9.78 | 0.716  0.627  0.667
-+ quarters and halves (v3 model)  806  0.667   0.6125 0.2121   9.79 | 0.705  0.630  0.667
-+ starting QB stats             806  0.659   0.6119 0.2119   9.78 | 0.698  0.623  0.654
-+ starting RB and receivers     806  0.658   0.6121 0.2120   9.77 | 0.695  0.616  0.662
-+ starters out, weighted (v4 model)  806  0.660   0.6124 0.2121   9.77 | 0.702  0.609  0.671
-v2 + starters (no quarters)     806  0.667   0.6123 0.2120   9.75 | 0.705  0.623  0.675
-pruned (v5 model, 12 inputs)    806  0.671   0.6088 0.2104   9.74 | 0.712  0.630  0.671
-v5 model (boosted trees)        806  0.665   0.6188 0.2147   9.90 | 0.691  0.630  0.675
-Betting line                    806  0.682   0.6049 0.2087   9.56 | 0.705  0.658  0.684
-Home team always                806  0.533   0.6917 0.2493  10.99 | 0.547  0.535  0.515
-{"share_agree": 0.8622828784119106, "acc_when_agree": 0.7050359712230215, "n_disagree": 111, "model_acc_when_disagree": 0.4594594594594595}
-[{"bucket": "(0.5, 0.55]", "n": 154, "avg_conf": 0.526455717332154, "hit_rate": 0.512987012987013}, {"bucket": "(0.55, 0.6]", "n": 156, "avg_conf": 0.5741521416326768, "hit_rate": 0.5705128205128205}, {"bucket": "(0.6, 0.7]", "n": 276, "avg_conf": 0.6439636202583577, "hit_rate": 0.717391304347826}, {"bucket": "(0.7, 0.8]", "n": 152, "avg_conf": 0.744116787042729, "hit_rate": 0.7631578947368421}, {"bucket": "(0.8, 1.0]", "n": 68, "avg_conf": 0.8415549651130481, "hit_rate": 0.8676470588235294}]
+Elo only                        807  0.653   0.6215 0.2164   9.94 | 0.670  0.648  0.639
++ team form                     807  0.652   0.6239 0.2175   9.95 | 0.688  0.620  0.647
++ quarterback                   807  0.649   0.6145 0.2133   9.89 | 0.674  0.627  0.647
++ injuries                      807  0.656   0.6096 0.2109   9.80 | 0.684  0.620  0.664
++ weather (v1 model)            807  0.667   0.6105 0.2112   9.78 | 0.695  0.630  0.676
++ pass/run detail               807  0.672   0.6116 0.2117   9.75 | 0.716  0.627  0.672
++ schedule strength (v2 model)  807  0.672   0.6119 0.2118   9.76 | 0.716  0.623  0.676
++ halves only                   807  0.670   0.6119 0.2118   9.77 | 0.716  0.627  0.668
++ quarters and halves (v3 model)  807  0.668   0.6121 0.2119   9.78 | 0.705  0.630  0.668
++ starting QB stats             807  0.659   0.6115 0.2117   9.77 | 0.698  0.623  0.655
++ starting RB and receivers     807  0.658   0.6117 0.2119   9.76 | 0.695  0.616  0.664
++ starters out, weighted (v4 model)  807  0.660   0.6120 0.2119   9.76 | 0.702  0.609  0.672
+v2 + starters (no quarters)     807  0.668   0.6119 0.2118   9.74 | 0.705  0.623  0.676
+pruned (v5 model, 12 inputs)    807  0.672   0.6084 0.2102   9.73 | 0.712  0.630  0.672
+v5 model (boosted trees)        807  0.665   0.6184 0.2145   9.89 | 0.691  0.630  0.676
+Betting line                    807  0.683   0.6046 0.2085   9.55 | 0.705  0.658  0.685
+Home team always                807  0.534   0.6915 0.2492  10.98 | 0.547  0.535  0.517
+{"share_agree": 0.862453531598513, "acc_when_agree": 0.7054597701149425, "n_disagree": 111, "model_acc_when_disagree": 0.4594594594594595}
+[{"bucket": "(0.5, 0.55]", "n": 154, "avg_conf": 0.5264557436546623, "hit_rate": 0.512987012987013}, {"bucket": "(0.55, 0.6]", "n": 156, "avg_conf": 0.5741522293502596, "hit_rate": 0.5705128205128205}, {"bucket": "(0.6, 0.7]", "n": 276, "avg_conf": 0.6439637956482438, "hit_rate": 0.717391304347826}, {"bucket": "(0.7, 0.8]", "n": 153, "avg_conf": 0.7441866592751061, "hit_rate": 0.7647058823529411}, {"bucket": "(0.8, 1.0]", "n": 68, "avg_conf": 0.8415551051291589, "hit_rate": 0.8676470588235294}]
 standardized coefficients (points of margin per 1 sd):
-{"d_f_pt_margin": 1.929, "elo_diff": 1.529, "d_qb_rush_ypg": 1.183, "d_o_sack_rate": -0.944, "d_qb_ypa": 0.856, "d_qb_val": 0.849, "d_qb_starts": 0.648, "d_inj_out": -0.622, "d_out_skill_yards": -0.612, "d_qb_change": -0.503, "rest_diff": 0.341, "neutral": -0.108}
+{"d_f_pt_margin": 1.929, "elo_diff": 1.529, "d_qb_rush_ypg": 1.183, "d_o_sack_rate": -0.943, "d_qb_ypa": 0.856, "d_qb_val": 0.849, "d_qb_starts": 0.647, "d_inj_out": -0.622, "d_out_skill_yards": -0.611, "d_qb_change": -0.503, "rest_diff": 0.341, "neutral": -0.108}
    gameday away_team home_team  pred_margin  home_win_prob  spread_line  market_home_prob  d_inj_out  d_qb_val
-2026-12-28       NYG       DET        9.363          0.767          7.0             0.698       -2.0     5.514
+2026-12-31       BAL       CIN        7.916          0.731          8.5             0.736        0.0     4.894
+2027-01-02       WAS       JAX        7.225          0.713          7.0             0.698        0.0     2.002
+2027-01-02        KC       LAC       -6.570          0.304         -7.0             0.302        2.0    -5.598
+2027-01-03       BUF       MIA      -16.726          0.096        -17.5             0.097        3.0    -9.747
+2027-01-03       IND       CLE        0.119          0.504          4.5             0.631        2.0    -1.267
+2027-01-03        LA        TB       -4.023          0.377         -3.5             0.398        2.0    -2.835
+2027-01-03       MIN       NYJ        0.296          0.509         -4.5             0.369        0.0    -0.592
+2027-01-03        NO       ATL       -2.832          0.413         -3.0             0.412        1.0    -1.636
+2027-01-03       NYG       DAL        5.463          0.665          3.0             0.588       -4.0     4.617
+2027-01-03       PIT       TEN       -0.095          0.497         -1.5             0.456        0.0     5.444
+2027-01-03       SEA       CAR       -0.652          0.480         -3.0             0.412        1.0    -0.117
+2027-01-03        LV       ARI       -0.708          0.478         -5.5             0.342        0.0    -2.417
+2027-01-03       DET       CHI        2.490          0.577          4.5             0.631       -4.0    -1.814
+2027-01-03       PHI        SF       12.048          0.826         17.5             0.903        1.0     8.483
+2027-01-03       DEN        NE       -3.834          0.383         -3.0             0.412       -1.0    -3.302
+2027-01-04       HOU        GB        4.098          0.625          3.5             0.602       -3.0     3.900
 best scoring quarter counts: {'Q2': 19, 'Q4': 11, 'Q1': 1, 'Q3': 1} | best half: {'2nd': 18, '1st': 14}
-{'elo_diff': 1.529, 'neutral': -0.108, 'd_f_pt_margin': 1.929, 'd_qb_val': 0.849, 'd_qb_starts': 0.648, 'd_qb_change': -0.503, 'd_qb_ypa': 0.856, 'd_qb_rush_ypg': 1.183, 'd_o_sack_rate': -0.944, 'd_inj_out': -0.622, 'd_out_skill_yards': -0.612, 'rest_diff': 0.341}
+{'elo_diff': 1.529, 'neutral': -0.108, 'd_f_pt_margin': 1.929, 'd_qb_val': 0.849, 'd_qb_starts': 0.647, 'd_qb_change': -0.503, 'd_qb_ypa': 0.856, 'd_qb_rush_ypg': 1.183, 'd_o_sack_rate': -0.943, 'd_inj_out': -0.622, 'd_out_skill_yards': -0.611, 'rest_diff': 0.341}
 blend model weight 0.25 acc 0.684
 blend model weight 0.5 acc 0.679
