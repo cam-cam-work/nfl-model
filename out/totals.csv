@@ -1,6 +1,6 @@
 game_id,away_team,home_team,pred_total,total_line,precip_used,rain_points,temp_f,wind_f,forecast_used
 2026_17_BAL_CIN,BAL,CIN,47.8,51.5,0.0,-0.0,34.0,2.0,yes
-2026_17_WAS_JAX,WAS,JAX,44.7,43.5,0.0,-0.0,63.0,6.0,yes
+2026_17_WAS_JAX,WAS,JAX,44.8,43.5,0.0,-0.0,63.0,6.0,yes
 2026_17_KC_LAC,KC,LAC,43.8,44.5,0.0,-0.0,70.0,0.0,
 2026_17_BUF_MIA,BUF,MIA,44.7,43.5,0.01,-0.0,72.0,7.0,yes
 2026_17_IND_CLE,IND,CLE,42.1,41.5,0.0,-0.0,41.0,7.0,yes
