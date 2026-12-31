@@ -1,17 +1,17 @@
 game_id,precip_chance,forecast,temp_f,wind_mph
-2026_17_BAL_CIN,0.0,Mostly Clear,36.0,1.0
-2026_17_WAS_JAX,1.0,Sunny,64.0,5.0
+2026_17_BAL_CIN,0.0,Mostly Cloudy,34.0,2.0
+2026_17_WAS_JAX,0.0,Sunny,63.0,6.0
 2026_17_KC_LAC,,,,
-2026_17_BUF_MIA,9.0,Mostly Sunny,74.0,9.0
-2026_17_IND_CLE,0.0,Mostly Sunny,40.0,6.0
-2026_17_LA_TB,0.0,Mostly Sunny,69.0,8.0
-2026_17_MIN_NYJ,6.0,Sunny,39.0,8.0
+2026_17_BUF_MIA,1.0,Sunny,72.0,7.0
+2026_17_IND_CLE,0.0,Sunny,41.0,7.0
+2026_17_LA_TB,0.0,Sunny,69.0,7.0
+2026_17_MIN_NYJ,0.0,Sunny,40.0,8.0
 2026_17_NO_ATL,,,,
 2026_17_NYG_DAL,,,,
-2026_17_PIT_TEN,4.0,Mostly Cloudy,56.0,10.0
-2026_17_SEA_CAR,0.0,Mostly Sunny,48.0,3.0
+2026_17_PIT_TEN,3.0,Mostly Cloudy,59.0,10.0
+2026_17_SEA_CAR,0.0,Sunny,49.0,3.0
 2026_17_LV_ARI,,,,
-2026_17_DET_CHI,8.0,Mostly Cloudy,44.0,10.0
-2026_17_PHI_SF,76.0,Rain,58.0,20.0
-2026_17_DEN_NE,7.0,Partly Cloudy,27.0,5.0
-2026_17_HOU_GB,,,,
+2026_17_DET_CHI,2.0,Partly Sunny,46.0,15.0
+2026_17_PHI_SF,80.0,Light Rain,56.0,9.0
+2026_17_DEN_NE,0.0,Mostly Clear,29.0,5.0
+2026_17_HOU_GB,43.0,Chance Light Rain,45.0,10.0
