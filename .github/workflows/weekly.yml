@@ -33,6 +33,8 @@ jobs:
           restore-keys: nflverse-
       - run: python scripts/fetch.py data
       - run: python scripts/espn_injuries.py data
+      - name: Switch to the backup when a listed starting quarterback is ruled out
+        run: python scripts/qb_fix.py data
       - run: python scripts/quarters.py data
       - run: python scripts/players.py data
       - run: python scripts/model.py data out | tee out/run.log
