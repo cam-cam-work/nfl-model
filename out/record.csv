@@ -59,3 +59,4 @@ season,week,gameday,away,home,pick,win_prob,winner,model_hit,line_pick,line_hit,
 2026,16,2026-12-27,SF,KC,SF,0.521,KC,False,SF,0.0,-0.7,11.0,11.7,False,False,False,False,401873153
 2026,16,2026-12-27,JAX,DAL,JAX,0.598,JAX,True,JAX,1.0,-3.2,-6.0,2.8,False,False,False,False,401873154
 2026,16,2026-12-28,NYG,DET,DET,0.767,DET,True,DET,1.0,9.4,7.0,2.4,False,False,False,False,401873155
+2026,17,2026-12-31,BAL,CIN,CIN,0.724,CIN,True,CIN,1.0,7.6,7.0,0.6,False,False,False,False,401873156
